@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "launch": "2026-10-28",
  "events": [
   {
@@ -60,7 +60,7 @@
   }
  ],
  "check": {
-  "date": "2026-11-16",
+  "date": "2026-11-23",
   "status": "aucune source exploitable (0 pages essayées) : estimation conservée",
   "source": "",
   "status_en": "no usable source: estimate kept"
